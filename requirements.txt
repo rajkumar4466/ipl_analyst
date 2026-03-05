@@ -1,0 +1,9 @@
+# Local dependencies
+openai
+pandas
+numpy
+kaggle
+datasets
+huggingface_hub
+python-dotenv
+tqdm
